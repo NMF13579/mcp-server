@@ -1,2 +1,9 @@
 export { appsApiClient } from "./apps";
 export { dbaasApiClient } from "./dbaas";
+export { sshApiClient } from "./ssh";
+export { projectsApiClient } from "./projects";
+export { s3ApiClient } from "./s3";
+export { domainsApiClient } from "./domains";
+export { serversApiClient } from "./servers";
+export { balancersApiClient } from "./balancers";
+export { firewallApiClient } from "./firewall";
